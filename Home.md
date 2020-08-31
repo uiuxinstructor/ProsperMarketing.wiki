@@ -1,4 +1,3 @@
-[[_TOC_]]
 
 Live Project Contact: 
 - Lacey: (727) 259-3997 [lacey@learncodinganywhere.com]()
